@@ -1,0 +1,75 @@
+body {
+    margin: 0;
+    height: 100vh;
+    overflow: hidden;
+    /* Replace 'background.jpg' with your background image file */
+    background-image: url('./images/ddlc.webp');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: #111;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+    user-select: none;
+    cursor: pointer;
+}
+
+/* Center picture styling */
+.center-pic {
+    max-width: 300px;
+    width: 80%;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.7);
+    z-index: 1;
+}
+
+.hint-text {
+    margin-top: 15px;
+    color: white;
+    background: rgba(0, 0, 0, 0.6);
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 14px;
+    z-index: 1;
+}
+
+/* Safe simulated pop-up window */
+.popup-box {
+    position: absolute;
+    width: 240px;
+    background: white;
+    color: black;
+    border: 3px solid #333;
+    box-shadow: 6px 6px 0px rgba(0, 0, 0, 0.6);
+    font-weight: bold;
+    text-align: center;
+    z-index: 10;
+}
+
+.popup-header {
+    background: #000080;
+    color: white;
+    padding: 5px 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+}
+
+.close-btn {
+    background: #ff4d4d;
+    color: white;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    padding: 2px 6px;
+}
+
+.popup-content {
+    padding: 25px 15px;
+    font-size: 20px;
+}
